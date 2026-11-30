@@ -1,0 +1,2 @@
+# WebRTC v2 preview
+Trystero Nostr signaling via external CDN; optional user-supplied TURN credentials. No secrets committed. Test two devices, corporate network, audio, screen share, file transfer and recording before production. Recording captures selected display and audio of peers present when recording begins. Speaker selection browser dependent. UI translations partial; diagnostics English. Reconnect manual. Public relays are not guaranteed accessible in Russia. No browser end-to-end test performed.
